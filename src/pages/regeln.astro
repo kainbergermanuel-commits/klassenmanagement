@@ -57,9 +57,9 @@ import plakat from '../assets/bilder/klassenregeln.jpg';
       <tbody>
         <tr><td>Hineinrufen</td><td>Regel 2 · Melden</td></tr>
         <tr><td>Tuscheln während der Erklärung</td><td>Regel 1 · Zuhören, Regel 3 · Respekt</td></tr>
-        <tr><td>Aufstehen ohne zu fragen</td><td>Regel 2 · Melden</td></tr>
-        <tr><td>Arbeitsauftrag ignorieren</td><td>Regel 1 · Anweisungen</td></tr>
-        <tr><td>Kippeln, mit Sachen spielen</td><td>Regel 4 · Hände und Gegenstände</td></tr>
+        <tr><td>Aufstehen während der Erklärung</td><td>Regel 1 · Zuhören</td></tr>
+        <tr><td>Sich einer Anweisung offen widersetzen</td><td>Regel 1 · Anweisungen</td></tr>
+        <tr><td>Kippeln, jemandem das Lineal wegnehmen</td><td>Regel 4 · Hände und Gegenstände</td></tr>
         <tr><td>Drängeln beim Rausgehen</td><td>Regel 3 · Respekt, Regel 4 · Hände</td></tr>
         <tr><td>Auslachen bei einer falschen Antwort</td><td>Regel 3 · Respekt</td></tr>
       </tbody>
@@ -67,44 +67,74 @@ import plakat from '../assets/bilder/klassenregeln.jpg';
   </div>
 
   <div class="text">
-    <h2>Die Stufen</h2>
+    <h2>Keine Grauzonen</h2>
     <p>
-      Konsequenzen wirken nicht durch Härte, sondern dadurch, dass sie sicher kommen. Sie sind
-      gestuft und gelten pro Tag. Am nächsten Morgen beginnt jedes Kind wieder bei null.
-    </p>
-    <ol class="steps">
-      <li><strong>Hinweis.</strong> Ich benenne die Regel. Mehr passiert nicht. Der Hinweis ist ein Entgegenkommen: eine Chance, selbst umzusteuern.</li>
-      <li><strong>Auszeit.</strong> Das Kind geht für eine Weile an einen ruhigen Platz im Raum, arbeitet mit, macht aber nicht aktiv mit. Es ist eine sichtbare, kurze Trennung von einer Gruppe, zu der es gerne gehört.</li>
-      <li><strong>Nachricht nach Hause.</strong> Die Eltern erfahren sachlich, welche Regel gebrochen wurde. Ohne Vorwurf, ohne Auftrag an sie.</li>
-    </ol>
-    <p>
-      <strong>Ausnahme bei Schwerem.</strong> Bei grober Respektlosigkeit oder wenn jemand gefährdet wird,
-      darf ich Stufen überspringen und gleich zur Auszeit oder zum Elternkontakt gehen.
+      Konsequenz scheitert selten am Willen. Sie scheitert an Verhalten, bei dem ich selbst zögere. Darum
+      lege ich für jede Regel fest, was sie erlaubt und was nicht. Danach ist jedes Verhalten rot oder grün.
+      Taucht doch eine Grauzone auf, erkläre ich der ganzen Klasse am nächsten Tag, wo die Linie verläuft.
     </p>
     <p>
-      <strong>Die Eltern kennen den Plan.</strong> Regeln und Stufen stelle ich zu Schulbeginn vor. Wenn ich
-      mich melde, ist das also keine Überraschung, sondern das, was vereinbart war.
+      Eine Grauzone mache ich leicht selbst: Jemand ruft die richtige Antwort hinein, und ich freue mich darüber.
+      Schon gilt Regel 2 nur noch für falsche Antworten. Deshalb nehme ich Hineingerufenes nie an, auch wenn
+      es stimmt. Dafür lasse ich nach jeder Frage Zeit, damit auch die zu Wort kommen, die länger denken.
+    </p>
+    <p>
+      <strong>Ein leeres Blatt ist kein Regelbruch.</strong> Wer nicht arbeitet, aber niemanden stört, ist kein
+      Fall für die Stufen. Da schaue ich zuerst auf mich und meinen Auftrag. Mehr dazu bei den
+      <a href={`${import.meta.env.BASE_URL}standards/#hilfe`}>hohen Standards</a>.
     </p>
   </div>
 
-  <Box art="offen" label="Noch offen: Rahmen in Österreich">
+  <div class="text">
+    <h2>Drei ruhige Stufen</h2>
+    <Note art="verbindung" href="training/" ziel="Training">Warnung und Timeout werden vorgespielt und geübt, bevor sie zum ersten Mal gebraucht werden.</Note>
     <p>
-      Wie lang die Auszeit dauert, wo sie stattfindet, ob die Stufen pro Tag oder pro Stunde zählen
-      (ich sehe die Klasse nicht den ganzen Tag) und wie die Nachricht nach Hause genau aussieht
-      (Mitteilungsheft in ClassHaven?), kläre ich noch. Auch die Erziehungsmittel nach § 47 SchUG
-      und die Hausordnung setzen den Rahmen.
+      Konsequenzen wirken nicht durch Härte, sondern dadurch, dass sie sicher kommen. Am nächsten
+      Morgen beginnt jedes Kind wieder bei null.
     </p>
-  </Box>
+    <ol class="steps">
+      <li><strong>Warnung.</strong> Name, Regel, „Warnung“. Kein Wort mehr. Sie ist ein Entgegenkommen: Du hast noch eine Chance.</li>
+      <li><strong>Timeout.</strong> Zwölf Minuten am Timeout-Tisch in der Klasse.</li>
+      <li><strong>Noch einmal Timeout,</strong> dazu eine Wiedergutmachung und eine sachliche Nachricht nach Hause: welche Regel, sonst nichts.</li>
+    </ol>
+    <p>
+      <strong>Eine Stufe überspringen darf ich auch.</strong> Bei einer groben Beleidigung etwa, oder wenn sich
+      jemand verletzen könnte. Diese Freiheit steht von Anfang an im Plan. Kinder und Eltern wissen, dass es
+      sie gibt und wofür. So bleibt sie Teil der Abmachung und wird keine Laune.
+    </p>
+    <p>
+      <strong>Für alle gleich.</strong> Auch Kinder mit Förderbedarf haben das Recht, diese Abläufe zu
+      lernen. Der Standard bleibt derselbe, die Unterstützung unterscheidet sich: mehr Übung, ein Bildkärtchen
+      am Platz, ein vereinbartes Zeichen. Das wird vorher mit Kind, Eltern und Förderteam abgestimmt.
+    </p>
+  </div>
+
+  <div class="text">
+    <h2 id="timeout">Das Timeout</h2>
+    <p>
+      Ein Timeout ist keine Strafe und keine Bloßstellung. Es ist ein kurzes Aussetzen in einer Klasse, zu der
+      das Kind gern gehört, und Zeit, ohne Publikum über das eigene Verhalten nachzudenken.
+    </p>
+    <ul>
+      <li><strong>In der Klasse, nicht vor der Tür.</strong> Das Kind bleibt im Raum und unter meiner Aufsicht. Mitarbeiten bleibt Pflicht, mitreden nicht.</li>
+      <li><strong>Zwölf Minuten, immer gleich.</strong> Lang genug, um zur Ruhe zu kommen, kurz genug, um nicht abzuhängen.</li>
+      <li><strong>Das Kind geht selbst.</strong> Der Weg zum Tisch ist der erste Schritt in die Verantwortung. Ich begleite nicht.</li>
+      <li><strong>Die Rückkehr ist willkommen.</strong> Das Kind meldet sich, ich nehme es freundlich zurück. Danach ist es wieder ganz dabei.</li>
+    </ul>
+    <p>
+      Mit der Zeit braucht man den Tisch immer seltener, nicht aus Angst, sondern weil die Regeln durch das
+      Training sitzen. Den rechtlichen Rahmen geben die Erziehungsmittel nach § 47 SchUG und die Hausordnung vor.
+    </p>
+  </div>
 
   <div class="text">
     <h2>Wie ich eine Konsequenz ausspreche</h2>
     <Note art="bild">Der Schiedsrichter pfeift, zeigt die Karte und läuft weiter. Er diskutiert nicht am Spielfeldrand.</Note>
     <p>Fast wichtiger als die Stufe ist die Art, wie ich sie überbringe:</p>
     <ul>
-      <li><strong>Regel nennen, Stufe nennen, fertig.</strong> „Das ist ein Hinweis. Regel 2, du hast hineingerufen.“</li>
+      <li><strong>Regel nennen, Stufe nennen, fertig.</strong> „Mia, Regel zwei. Warnung.“</li>
       <li><strong>Sachlicher Ton.</strong> Kein Ärger in Stimme oder Körper. Ich bin nur der Bote.</li>
       <li><strong>Nichts dazu.</strong> Keine Predigt, keine Frage nach dem Warum, kein „Ich bin enttäuscht“.</li>
-      <li><strong>Selbst gehen lassen.</strong> Zur Auszeit geht das Kind selbst. Ich begleite nicht.</li>
       <li><strong>Weitermachen.</strong> Nach wenigen Sekunden unterrichte ich weiter, ohne auf eine Antwort zu warten.</li>
     </ul>
   </div>
@@ -112,6 +142,14 @@ import plakat from '../assets/bilder/klassenregeln.jpg';
   <Box art="merke">
     <p>Die Verantwortung bleibt beim Kind. Mein Ärger würde sie ihm abnehmen.</p>
   </Box>
+
+  <div class="text">
+    <p>
+      <strong>Und wenn ich falsch pfeife?</strong> Auch Schiedsrichter irren sich. Dann sage ich es vor allen:
+      „Das war mein Fehler. Die Warnung ist gestrichen.“ Ich korrigiere, was ich selbst als falsch erkenne,
+      nicht, was am lautesten bestritten wird. So sieht die Klasse: Der Plan gilt auch für mich.
+    </p>
+  </div>
 
   <div class="text">
     <h2>Wenn es kippt</h2>
@@ -122,22 +160,39 @@ import plakat from '../assets/bilder/klassenregeln.jpg';
     </p>
     <ul>
       <li><strong>Den Moment verloren geben.</strong> Ich muss nicht sofort antworten und nicht vor der Klasse gewinnen.</li>
-      <li><strong>Nicht persönlich nehmen.</strong> Vor mir steht ein Kind, kein Gegner.</li>
-      <li><strong>Ruhig weitermachen.</strong> Kurzer Blick, dann wende ich mich ab und unterrichte weiter. Die Temperatur im Raum sinkt.</li>
-      <li><strong>Später, sachlich.</strong> Wenn das Kind sich beruhigt hat, nenne ich Regel und Konsequenz. Ohne Debatte.</li>
-      <li><strong>Bei Weigerung Zeit geben.</strong> „Du hast eine Minute zum Nachdenken.“ Kein Machtkampf vor Publikum. Bleibt es dabei, folgt nach der Stunde die nächste Stufe.</li>
+      <li><strong>Als Test lesen, nicht als Angriff.</strong> Vor mir steht ein Kind, kein Gegner. Oft prüft es nur, ob ich verlässlich bin.</li>
+      <li><strong>Ruhig weitermachen.</strong> Ein kurzer Blick, dann wende ich mich ab und unterrichte weiter. Die Temperatur im Raum sinkt.</li>
+      <li><strong>Eine goldene Brücke bauen.</strong> Nach ein, zwei Minuten gehe ich leise hin: „Ich gebe dir zwei Minuten. Gehst du, ist es ein normales Timeout. Bleibst du sitzen, bist du heute an deinem Platz im Timeout, und deine Eltern bekommen eine Nachricht. Du entscheidest.“ Dann gehe ich weg.</li>
+      <li><strong>Die Entscheidung beim Kind lassen.</strong> Kein Nachdrängen, kein Zuschauen. Es gilt genau, was ich gesagt habe, ohne Debatte und ohne Predigt danach.</li>
     </ul>
   </div>
 
+  <Box art="merke">
+    <p>Den Moment kann ich verlieren. Den Plan nie.</p>
+  </Box>
+
   <div class="text">
-    <h2>Den Überblick behalten</h2>
+    <h2>Wenn es ernst wird</h2>
     <p>
-      Eine einfache Strichliste reicht: ein Kästchen pro Kind und Tag. Ab der zweiten Stufe notiere
-      ich kurz, was war. So bleibe ich fair, und bei Elterngesprächen habe ich Fakten statt Eindrücke.
+      Fliegt ein Sessel oder ist jemand in Gefahr, gelten nicht zuerst die Stufen. Dann gilt: erst
+      Sicherheit, dann der Plan. Ich gehe ruhig dazwischen, sage wenig und leise. Wenn nötig, holt ein Kind Hilfe
+      aus dem Nachbarzimmer. Die Konsequenz kommt später, wenn das Kind wieder ansprechbar ist: sachlich, als
+      Stufe drei, mit einer Wiedergutmachung. Wiederholt sich so etwas, frage ich, ob mehr dahintersteckt, und hole
+      Schulpsychologie, Beratungslehrkraft oder Förderteam dazu.
+    </p>
+    <p>
+      Nur bei Gefahr hole ich sofort Hilfe in die Klasse. Alles andere regelt der Plan, gerade wenn ein Kind ihn testet.
+    </p>
+
+    <h2>Eltern: informieren, nicht einspannen</h2>
+    <p>
+      Am ersten Elternabend stelle ich Regeln, Stufen und die Art meiner Nachricht vor. Kommt später eine,
+      ist sie keine Überraschung: was geschah, welche Regel, was die Schule tut. Ohne Vorwurf und ohne Auftrag.
+      Das gilt für Regelverstöße im Alltag. Geht es um Sorgen um ein Kind, braucht es das persönliche Gespräch.
     </p>
   </div>
 
   <p class="quelle">
-    Struktur der Regeln, der Abdeckungsprobe, der Stufen und des Vorgehens bei Eskalation angelehnt an Michael Linsin, <em>Smart Classroom Management</em>.
+    Struktur der Regeln, der Abdeckungsprobe, der Stufen und des Vorgehens bei Eskalation angelehnt an Michael Linsin, <em>Smart Classroom Management</em>. Die goldene Brücke und die Gesichtswahrung angelehnt an Matthias Schranner.
   </p>
 </Base>

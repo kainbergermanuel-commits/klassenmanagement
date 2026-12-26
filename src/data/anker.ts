@@ -5,7 +5,7 @@ export const anker = [
   { slug: 'haltung', gruppe: 'fundament', icon: 'compass', titel: 'Haltung', kurz: 'Ich schütze das Recht jedes Kindes, in Ruhe zu lernen. Als Schiedsrichter, nicht als Richter.' },
   { slug: 'selbstfuehrung', gruppe: 'fundament', icon: 'user-round-cog', titel: 'Selbstführung', kurz: 'Bevor ich die Klasse führe, führe ich mich selbst. Drei Rollen, innerer Status, Fokus durch Weglassen.' },
   { slug: 'beziehung', gruppe: 'fundament', icon: 'heart-handshake', titel: 'Beziehung', kurz: 'Regeln wirken nur, wenn Kinder gerne dazugehören. Schülerliebe heißt: das Beste wollen, nicht das Bequemste.' },
-  { slug: 'regeln', gruppe: 'struktur', nav: 'Regeln', icon: 'scale', titel: 'Regeln & Konsequenzen', kurz: 'Vier klare Regeln, ruhige Stufen, jeder Tag ein Neubeginn.' },
+  { slug: 'regeln', gruppe: 'struktur', nav: 'Regeln', icon: 'scale', titel: 'Regeln & Konsequenzen', kurz: 'Vier klare Regeln, drei ruhige Stufen, jeder Tag ein Neubeginn.' },
   { slug: 'training', gruppe: 'struktur', icon: 'repeat', titel: 'Training', kurz: 'Was zählt, wird vorgezeigt, geübt und wiederholt. Erklären allein reicht nie.' },
   { slug: 'routinen', gruppe: 'struktur', icon: 'list-checks', titel: 'Routinen', kurz: 'Zehn feste Abläufe, die dem Alltag einen verlässlichen Takt geben.' },
   { slug: 'gewohnheiten', gruppe: 'kultur', icon: 'sprout', titel: 'Gewohnheiten', kurz: 'Kleine, wiederkehrende Rituale, die Wertschätzung zur Selbstverständlichkeit machen.' },

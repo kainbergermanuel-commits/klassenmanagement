@@ -21,33 +21,39 @@ const phasen = [
 // t = Minute in der Stunde (für Zeitleiste und Phasen), zeit = was links steht.
 const szenen = [
   { t: 0, zeit: '0′', titel: 'An der Tür', anker: ['beziehung', 'haltung'],
-    text: 'Ich stehe an der Tür, bevor die Kinder kommen. Jedes Kind bekommt einen Blick, seinen Namen und einen kurzen Satz. Das Kind, das gestern eine Auszeit hatte, begrüße ich genauso wie alle anderen. Heute ist ein neuer Tag.' },
+    text: 'Ich stehe an der Tür, bevor die Kinder kommen. Jedes Kind bekommt einen Blick, seinen Namen und einen kurzen Satz. Das Kind, das gestern im Timeout war, begrüße ich genauso wie alle anderen. Heute ist ein neuer Tag.' },
   { t: 1, zeit: '1′', titel: 'Basis-Start', anker: ['routinen', 'training'],
     text: 'Platz, Material, Board, Startauftrag, Ruhe. Der Startauftrag steht schon an der Tafel, die Kinder beginnen ohne Aufforderung. Ich sage nichts. Wer trödelt, bekommt einen Blick zur Routinenkarte.' },
   { t: 5, zeit: '5′', titel: 'Fokus-Signal und Ziel', anker: ['routinen', 'bilder', 'flow'],
     text: 'Stopp, Blick, Ruhe, Zuhören. Ich beginne erst, wenn es wirklich still ist, und rede nie gegen Lärm an. Dann kommt das Ziel der Stunde, sichtbar an der Tafel und im Bild unserer Expedition.',
-    sage: '„Heute erreichen wir Lager 2. Am Ende kann jede und jeder fünf Sätze über den eigenen Tagesablauf schreiben.“' },
-  { t: 9, zeit: '9′', titel: 'Ein Hinweis', anker: ['regeln', 'selbstfuehrung'],
-    text: 'Während ich erkläre, tuscheln zwei Kinder. Ich halte kurz inne, benenne ruhig die Regel und erkläre weiter. Kein Seufzen, keine Predigt, kein Ärger. Mein innerer Status bleibt, wo er war.',
-    sage: '„Regel eins: Zuhören. Danke.“' },
+    sage: '„Heute erreichen wir Lager zwei: fünf Sätze über deinen Tagesablauf.“' },
+  { t: 9, zeit: '9′', titel: 'Die Jacke', anker: ['regeln', 'selbstfuehrung'],
+    text: 'Mitten in der Erklärung steht Sara auf und will ihre Jacke aufhängen. Ich zögere nicht, denn die Linie ist geklärt. Sie setzt sich, ich erkläre weiter. Kein Seufzen, keine Predigt, kein Ärger.',
+    sage: '„Sara, Regel eins. Warnung.“' },
+  { t: 12, zeit: '12′', titel: 'Das Lineal', anker: ['haltung', 'regeln'],
+    text: 'Jonas hat Lea das Lineal weggenommen. Ich frage nicht nach dem Warum und eröffne keinen Gerichtssaal. Lea hat ihr Lineal wieder, und das Ganze dauert zehn Sekunden.',
+    sage: '„Jonas, Regel vier. Warnung.“' },
   { t: 15, zeit: '15′', titel: 'Die Arbeitsphase startet', anker: ['routinen', 'flow', 'standards'],
-    text: 'Der Auftrag steht in drei Schritten an der Tafel, dazu drei Stufen zur Wahl: Basis, Weiter, Gipfel. Lesen, beginnen, konzentrieren, dranbleiben. Wer nicht weiterkommt, kennt den Weg: denken, nachschauen, Partner, fragen.' },
-  { t: 19, zeit: '19′', titel: 'Ich gehe herum und schweige', anker: ['flow', 'selbstfuehrung'],
-    text: 'Leise Rückmeldung am Platz, ein Nicken, ein Zeigen auf die Lösungskontrolle. Keine Durchsage in die Stille, auch wenn mir gerade etwas einfällt. Es kann bis zum Ende der Phase warten.' },
-  { t: 24, zeit: '24′', titel: 'Die Auszeit', anker: ['regeln', 'training'],
-    text: 'Ein Kind, das schon einen Hinweis hatte, ruft wieder hinein. Ich gehe hin und sage leise, dass es jetzt eine Auszeit hat. Es nimmt sein Heft und arbeitet am ruhigen Platz weiter. Den Ablauf haben wir in der ersten Woche geübt, niemand muss verhandeln.',
-    hinweis: { text: 'Wie die Auszeit im österreichischen Rahmen genau aussieht, ist noch offen.', href: 'regeln/' } },
+    text: 'Der Auftrag steht in drei Schritten an der Tafel, dazu drei Stufen zur Wahl: Basis, Weiter, Gipfel. Wer hängt, kennt den Weg: denken, nachschauen, Partner, fragen. Ich gehe durch die Reihen, gebe leise Rückmeldung und mache keine Durchsage in die Stille.' },
+  { t: 20, zeit: '20′', titel: 'Richtig, aber hineingerufen', anker: ['regeln', 'selbstfuehrung'],
+    text: 'Wir vergleichen den ersten Satz. Mia ruft die richtige Antwort hinein. Ich nehme sie nicht an, auch wenn sie stimmt. Dann warte ich, bis andere Hände oben sind.',
+    sage: '„Mia, Regel zwei. Warnung.“' },
+  { t: 24, zeit: '24′', titel: 'Das Timeout', anker: ['regeln', 'training'],
+    text: 'Mia ruft wieder hinein. Sie seufzt, murmelt „Mir doch egal“, nimmt ihr Heft und geht selbst an den Tisch beim Regal. Ich höre es und gehe nicht darauf ein. Den Ablauf haben wir in der ersten Woche geübt, niemand muss verhandeln.',
+    sage: '„Regel zwei. Timeout.“' },
   { t: 30, zeit: '30′', titel: 'Unruhe am Fenstertisch', anker: ['flow', 'haltung'],
     text: 'Vier Kinder sind fertig und beginnen zu plaudern. Bevor ich an Regeln denke, schaue ich auf die Aufgabe: Sie waren unterfordert. Ich lege ihnen die Gipfel-Aufgabe hin. Zwei Minuten später ist es wieder still.' },
-  { t: 34, zeit: '34′', titel: 'Zehn Minuten später', anker: ['beziehung'],
-    text: 'Das Kind von vorhin ist zurück an seinem Platz. Ich bitte es, mir beim Einsammeln der Lösungsblätter zu helfen. Kein Wort über den Vorfall. Die Sache ist erledigt, das Kind ist willkommen.' },
+  { t: 36, zeit: '36′', titel: 'Zwölf Minuten später', anker: ['beziehung'],
+    text: 'Mia meldet sich und fragt, ob sie zurückkommen darf. Kurz darauf hilft sie mir beim Austeilen. Kein Wort über den Vorfall. Die Sache ist erledigt, Mia ist willkommen.',
+    sage: '„Ja, gerne.“' },
   { t: 38, zeit: '38′', titel: 'Wechsel zur Partnerarbeit', anker: ['training', 'standards'],
-    text: 'Signal, Material, Wechsel, bereit. Der Wechsel dauert zu lange und wird laut. Ich schimpfe nicht. Alle zurück auf den Platz, wir machen es noch einmal. Beim zweiten Mal sitzt es in fünfzehn Sekunden.',
+    text: 'Der Wechsel dauert zu lange und wird laut. Ich schimpfe nicht. Alle zurück auf den Platz, wir machen es noch einmal. Es wird besser, aber es sitzt nicht. Ein dritter Versuch würde die Stunde kosten. Ich lasse es für heute gut sein und notiere es mir.',
     sage: '„Das geht besser. Noch einmal.“' },
   { t: 46, zeit: '46′', titel: 'Abschluss und Ausblick', anker: ['routinen', 'bilder', 'standards'],
-    text: 'Sichern, ordnen, notieren, weitergehen. Wir schauen auf das Ziel von vorhin: Lager 2 erreicht? Ein Kind, das heute zum ersten Mal ohne Hilfe fertig wurde, nenne ich beim Namen. Verdientes Lob, nicht für das Selbstverständliche.' },
+    text: 'Sichern, ordnen, notieren, weitergehen. Wir schauen auf das Ziel von vorhin: Lager zwei erreicht? Emma sage ich, was genau gelungen ist. Verdientes Lob, nicht für das Selbstverständliche.',
+    sage: '„Den dritten Satz hast du selbst ausgebessert.“' },
   { t: 50, zeit: 'Danach', titel: 'Zwei Minuten für mich', anker: ['gewohnheiten', 'selbstfuehrung', 'haltung'],
-    text: 'Eine gute Nachricht nach Hause für das Kind, das heute allein fertig wurde. Eine Notiz für morgen: Der Wechsel zur Partnerarbeit sitzt noch nicht, wir üben ihn gleich am Anfang. Und das Kind mit der Auszeit beginnt morgen wieder bei null.' },
+    text: 'Eine gute Nachricht nach Hause, nach fester Reihenfolge. Eine Notiz für morgen: Der Wechsel zur Partnerarbeit sitzt noch nicht, wir üben ihn zuerst. Und Mia beginnt morgen wieder bei null.' },
 ];
 
 const phaseVon = (t: number) => phasen.find((p) => t >= p.von && t < p.bis)?.name ?? 'Nach dem Läuten';
@@ -93,7 +99,6 @@ let letztePhase = '';
               <h3>{s.titel}</h3>
               <p>{s.text}</p>
               {s.sage && <p class="szene-sage"><Icon name="message-circle" size={16} />{s.sage}</p>}
-              {s.hinweis && <p class="szene-hinweis"><Icon name="circle-help" size={15} /><span>{s.hinweis.text} <a href={`${base}${s.hinweis.href}`}>Mehr dazu</a></span></p>}
               <div class="szene-anker">
                 {s.anker.map((slug) => {
                   const b = finde(slug);
@@ -111,7 +116,7 @@ let letztePhase = '';
     <h2>Neun Anker und ein Ziel in fünfzig Minuten</h2>
     <p>
       In einer einzigen Stunde kommt jeder Anker vor, die meisten mehrmals. Und kaum eine Szene
-      kommt mit einem Anker allein aus: Die Auszeit funktioniert, weil sie trainiert ist. Die
+      kommt mit einem Anker allein aus: Das Timeout funktioniert, weil es trainiert ist. Die
       Reparatur danach, weil die Beziehung trägt. Die Stille in der Arbeitsphase, weil Routinen
       und Flow zusammenspielen.
     </p>
@@ -135,7 +140,11 @@ let letztePhase = '';
     <p>
       Ich werde nicht laut. Ich verhandle keine Konsequenz. Ich halte keine Predigt vor der Klasse.
       Ich lobe niemanden fürs Stillsitzen. Ich unterbreche die Arbeitsphase nicht für etwas, das warten
-      kann. Und ich nehme den Ärger über die Auszeit nicht mit in die nächste Szene.
+      kann. Und ich nehme den Ärger über eine Stufe nicht mit in die nächste Szene.
+    </p>
+    <p>
+      Nicht alles gelingt: Der Wechsel hat gewackelt, und Mia hat das letzte Wort gemurmelt. Beides ist kein
+      Scheitern. Es ist der Stoff für morgen.
     </p>
     <p>
       Das ist keine Frage der Selbstbeherrschung im Moment. Es ist das Ergebnis von allem, was vorher
