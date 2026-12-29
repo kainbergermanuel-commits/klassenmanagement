@@ -5,7 +5,11 @@ export interface Tag { datum: string; eintraege: Eintrag[] }
 
 export const neues: Tag[] = [
   { datum: '2026-12-29', eintraege: [
-    { art: 'neu', titel: 'Was sage ich, wenn …?', text: '50 Situationen aus dem Schulalltag zum Nachschlagen, mit Suche und Sätzen für den Moment.', ziel: 'situationen/' },
+    { art: 'neu', titel: 'Situationen mit Eltern', text: 'Eine verärgerte Nachricht und der Wunsch nach einer Ausnahme: freundlich zuhören, beim Plan bleiben.', ziel: 'situationen/#eltern' },
+    { art: 'neu', titel: 'Ein neues Kind kommt', text: 'Vorbereiten, persönlich begrüßen und zwei Monate lang eine Patenschaft.', ziel: 'situationen/#neues-kind' },
+    { art: 'neu', titel: 'Wer hat heute nichts von mir gehört?', text: 'Eine Frage nach der Stunde für die Kinder, die nie auffallen.', ziel: 'beziehung/#nichts-gehoert' },
+    { art: 'neu', titel: 'Wozu Ruhe?', text: 'Zuhören, Training, Wachstum und im besten Fall Flow: was Ruhe möglich macht.', ziel: 'flow/' },
+    { art: 'neu', titel: 'Was sage ich, wenn …?', text: 'Situationen aus dem Schulalltag zum Nachschlagen, mit Suche und Sätzen für den Moment.', ziel: 'situationen/' },
     { art: 'neu', titel: 'Warum so?', text: 'Am Ende jeder Anker-Seite stehen jetzt die Ideen, auf denen sie aufbaut.', ziel: 'haltung/' },
     { art: 'neu', titel: 'Und in deiner Klasse?', text: 'Was andere anpassen dürfen und was nicht verhandelbar ist.' , ziel: '' },
     { art: 'geaendert', titel: 'Grobe Beleidigung', text: 'Sofort Stufe drei, ruhig und ohne Wortgefecht. Vorher stand hier nur, dass die Warnung entfallen darf.', ziel: 'situationen/' },
