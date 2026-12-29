@@ -5,6 +5,7 @@ import Icon from '../components/Icon.astro';
 import { routinen } from '../data/routinen';
 import plakat from '../assets/bilder/klassenregeln.jpg';
 import mindmap from '../assets/bilder/respekt-mindmap.jpg';
+import vertretung from '../assets/bilder/vertretungsblatt.jpg';
 
 const base = import.meta.env.BASE_URL;
 const datei = (name: string) => `${base}material/${name}`;
@@ -16,7 +17,7 @@ const plakate = [
   { titel: 'Mindmap Respekt und Wertschätzung', text: 'Was Kinder sich vom Miteinander wünschen. Gut für die KV-Stunde.', bild: mindmap, datei: 'mindmap-respekt-und-wertschaetzung.jpg', anker: 'haltung' },
 ];
 ---
-<Base title="Material · Klassenmanagement-System" description="Plakat, Mindmap und Routinenkarten zum Herunterladen.">
+<Base title="Material · Klassenmanagement-System" description="Plakat, Mindmap, Vertretungsblatt und Routinenkarten zum Herunterladen.">
   <section class="hero">
     <span class="icon-badge icon-badge-lg"><Icon name="folder-down" size={28} /></span>
     <div class="eyebrow">Zum Herunterladen</div>
@@ -50,6 +51,22 @@ const plakate = [
         </div>
       </div>
     ))}
+  </div>
+
+  <div class="text">
+    <h2 id="vertretungsblatt">Für die Vertretung</h2>
+    <p>Eine A4-Seite, die alles sagt, was eine Vertretung in meiner Klasse wissen muss. Ausdrucken, ausfüllen, ins Lehrerpult legen.</p>
+  </div>
+  <div class="grid wide material-grid">
+    <div class="card material-card">
+      <Image src={vertretung} alt="Vertretungsblatt mit sieben Abschnitten: Beginn der Stunde, leise werden, Auftrag, Störungen, Ende der Stunde, wer weiterhilft und Rückmeldung" widths={[400, 700]} sizes="(max-width: 600px) 100vw, 480px" loading="lazy" style="border:1px solid var(--line)" />
+      <h3>Vertretungsblatt</h3>
+      <p>Sieben kurze Abschnitte mit Zeilen zum Ausfüllen. Die Abläufe stehen schon da.</p>
+      <div class="material-actions">
+        <a class="dl-btn" href={datei('vertretungsblatt.pdf')} download><Icon name="download" size={16} />Herunterladen</a>
+        <a class="dl-more" href={`${base}routinen/#vertretung`}>Im System ansehen</a>
+      </div>
+    </div>
   </div>
 
   <div class="text">

@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- Quelle für public/material/vertretungsblatt.pdf. PDF und Vorschaubild neu erzeugen: python3 vorlagen/vertretungsblatt.py -->
+<html lang="de"><head><meta charset="utf-8"><title>Vertretungsblatt</title>
+<style>
+@font-face{font-family:Fraunces;src:url(SERIF_NORMAL);font-weight:100 900}
+@font-face{font-family:Fraunces;src:url(SERIF_ITALIC);font-weight:100 900;font-style:italic}
+@font-face{font-family:Quelle;src:url(SANS_NORMAL);font-weight:200 900}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:10.4pt/1.42 Quelle,sans-serif;color:#1a2426;background:#fff}
+.blatt{width:210mm;height:297mm;padding:13mm 15mm 10mm;display:flex;flex-direction:column}
+h1{font:560 25pt/1.1 Fraunces,serif;letter-spacing:-.015em;margin:0}
+.kopf{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm;border-bottom:1.2pt solid #0e7f78;padding-bottom:4mm}
+.danke{font:italic 420 10.8pt/1.4 Fraunces,serif;margin:0;white-space:nowrap}
+.f{display:flex;align-items:flex-end;gap:2mm}
+.f b{font-weight:600;white-space:nowrap}
+.f i{flex:1;border-bottom:.7pt solid #8d9995;height:8.4mm}
+.angaben{display:grid;grid-template-columns:1fr 1fr 1.5fr 1.2fr;gap:5mm;margin:1.5mm 0 5mm}
+.raster{display:grid;grid-template-columns:1fr 1fr;gap:4.5mm 7mm;flex:1;align-content:space-between}
+section{break-inside:avoid}
+h2{font:560 13.5pt/1.2 Fraunces,serif;margin:0 0 1.6mm;display:flex;gap:2.2mm;align-items:center}
+h2 span{flex:none;width:6.4mm;height:6.4mm;border-radius:50%;background:#0e7f78;color:#fff;font:650 9.5pt/6.4mm Quelle;text-align:center}
+p{margin:0 0 1.4mm}
+ul{margin:0 0 1mm;padding-left:4.4mm}li{margin-bottom:.7mm}li::marker{color:#0e7f78}
+.breit{grid-column:1/-1}
+.zwei{display:grid;grid-template-columns:1fr 1fr;gap:0 7mm}
+.box{background:#eef6f5;border-radius:3mm;padding:3.6mm 4.5mm}
+ol.r{margin:0;padding-left:5mm}ol.r li::marker{font-weight:650}
+.zeile{border-bottom:.7pt solid #8d9995;height:8.6mm}
+.fuss{display:flex;justify-content:space-between;font-size:8.5pt;color:#56645f;margin-top:4.5mm}
+</style></head><body><div class="blatt">
+<div class="kopf"><h1>Vertretungsblatt</h1><p class="danke">Danke fürs Einspringen! Die Klasse kennt ihre Abläufe.<br>Zeigen Sie einfach auf die Karten an der Wand.</p></div>
+<div class="angaben"><div class="f"><b>Klasse</b><i></i></div><div class="f"><b>Raum</b><i></i></div><div class="f"><b>Fach, Stunde</b><i></i></div><div class="f"><b>Datum</b><i></i></div></div>
+<div class="raster">
+<section><h2><span>1</span>So beginnt die Stunde</h2>
+<ul><li>An der Tür stehen und die Kinder begrüßen.</li><li><b>Basis-Start:</b> Platz, Material, Board, Startauftrag, Ruhe.</li></ul>
+<div class="f"><b>Startauftrag</b><i></i></div><div class="zeile"></div></section>
+<section><h2><span>2</span>So wird es leise</h2>
+<ul><li><b>Fokus-Signal:</b> Stopp, Blick, Ruhe, Zuhören.</li><li>Warten, bis alle so weit sind. Erst dann sprechen, lieber leise als laut.</li></ul>
+<div class="f"><b>Unser Signal</b><i></i></div></section>
+<section class="breit"><h2><span>3</span>Daran arbeiten wir heute</h2>
+<div class="f"><b>Auftrag</b><i></i></div><div class="zeile"></div>
+<div class="zwei"><div class="f"><b>Material liegt</b><i></i></div><div class="f"><b>Wer fertig ist</b><i></i></div></div>
+<p style="margin-top:2.4mm"><b>Wer Hilfe braucht:</b> zuerst selbst denken, dann nachschauen, dann den Partner fragen, dann Sie.</p></section>
+<section class="breit box"><h2><span>4</span>Wenn jemand stört</h2>
+<div class="zwei"><div><p><b>Unsere vier Regeln</b></p><ol class="r"><li>Zuhören und Anweisungen genau folgen</li><li>Melden und warten</li><li>Respektvoll miteinander umgehen</li><li>Hände, Füße und Gegenstände bei sich halten</li></ol></div>
+<div><p><b>Ruhig, kurz, für alle gleich</b></p><ul><li><b>Warnung:</b> Name, Regel, „Warnung“. Sonst nichts.</li><li><b>Timeout:</b> zwölf Minuten am Timeout-Tisch in der Klasse. Das Kind geht selbst.</li><li><b>Danach:</b> bitte unten notieren. Das Weitere übernehme ich.</li></ul></div></div>
+<p style="margin:1.6mm 0 0"><b>Ist jemand in Gefahr,</b> geht die Sicherheit vor: sofort Hilfe holen.</p></section>
+<section><h2><span>5</span>So endet die Stunde</h2>
+<ul><li>Fünf Minuten vor Schluss beginnen.</li><li><b>Abschluss:</b> sichern, ordnen, notieren, weitergehen.</li><li>Die Stunde beenden Sie, nicht die Glocke.</li></ul></section>
+<section><h2><span>6</span>Wer weiterhilft</h2>
+<div class="f"><b>Diese zwei Kinder</b><i></i></div><div class="f"><b>Im Nachbarzimmer</b><i></i></div><div class="f"><b>Sekretariat</b><i></i></div></section>
+<section class="breit"><h2><span>7</span>Eine Zeile für mich genügt</h2>
+<div class="f"><b>Das ist gelungen</b><i></i></div><div class="f"><b>Das soll ich wissen</b><i></i></div><div class="zeile"></div></section>
+</div>
+<div class="fuss"><span>Klassenmanagement-System · Manuel Kainberger</span><span>Bitte nichts Vertrauliches über einzelne Kinder eintragen.</span></div>
+</div></body></html>
