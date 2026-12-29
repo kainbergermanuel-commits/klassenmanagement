@@ -396,7 +396,7 @@ a.card:hover::after { opacity: 1; }
 .dd-text { display: flex; flex-direction: column; min-width: 0; }
 .dd-text strong { font-family: var(--serif); font-weight: 560; font-size: 1.02rem; }
 .dd-text small { color: var(--ink-soft); font-size: 0.82rem; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.dd-extra { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.6rem; margin-top: 0.5rem; }
+.dd-extra { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.6rem; margin-top: 0.5rem; }
 .dd-ziel {
   display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 0.8rem;
   border-radius: 14px; text-decoration: none; color: var(--ink);
@@ -729,9 +729,9 @@ main.wrap > .blatt {
   .blatt .grad { background: none; color: var(--accent); }
 }
 
-/* Startseite: Stunde und Auf einer Seite nebeneinander */
-.extra-grid { grid-template-columns: repeat(2, 1fr) !important; margin-top: -0.8rem; }
-@media (max-width: 640px) { .extra-grid { grid-template-columns: 1fr !important; } }
+/* Startseite: Stunde, Nachschlagen und Auf einer Seite nebeneinander */
+.extra-grid { grid-template-columns: repeat(3, 1fr) !important; margin-top: -0.8rem; }
+@media (max-width: 760px) { .extra-grid { grid-template-columns: 1fr !important; } }
 
 /* Drucken-Knopf: ruhige Kapsel statt Vollton, gleitender Pastellverlauf beim Hover */
 .druck-btn {
@@ -761,3 +761,38 @@ main.wrap > .blatt {
   background: radial-gradient(ellipse 46% 62% at 50% 62%, rgba(248,246,241,0.94) 0 72%, rgba(248,246,241,0) 100%);
 }
 @media (max-width: 560px) { .hero-logo img { width: 190px; } }
+
+/* ───────── Was sage ich, wenn …? ───────── */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sit-werkzeug { margin-top: 2.2rem; }
+.sit-werkzeug[hidden], .sit[hidden], .sit-gruppe[hidden] { display: none; }
+.sit-suche { display: flex; align-items: center; gap: 0.7rem; padding: 0 1.1rem; border-radius: 999px; background: var(--surface-solid); border: 1px solid var(--ink-soft); color: var(--accent); }
+.sit-suche:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+.sit-suche input { flex: 1; min-width: 0; height: 52px; border: 0; background: none; outline: none; font: inherit; color: var(--ink); }
+.sit-suche input::placeholder { color: var(--ink-soft); opacity: 1; }
+.sit-stand { min-height: 1.7em; margin: 0.5rem 1.1rem 0; color: var(--ink-soft); font-size: 1rem; }
+.sit-gruppe h2 { margin-bottom: 0.2em; }
+.sit-kurz { color: var(--ink-soft); }
+.sit { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); margin-bottom: 0.6rem; }
+.sit[open] { background: var(--surface-solid); box-shadow: var(--shadow); }
+.sit summary { display: flex; align-items: center; gap: 0.8rem; min-height: 52px; padding: 0.7rem 1.1rem; cursor: pointer; list-style: none; border-radius: 16px; }
+.sit summary::-webkit-details-marker { display: none; }
+.sit summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.sit-titel { flex: 1; min-width: 0; font-weight: 600; line-height: 1.35; }
+.sit-regel { flex: none; padding: 0.1rem 0.65rem; border-radius: 999px; font-size: 0.88rem; font-weight: 600; white-space: nowrap; color: var(--accent); background: var(--merke-a); }
+.sit-chev { color: var(--accent); transition: transform 0.2s; }
+.sit[open] .sit-chev { transform: rotate(180deg); }
+.sit-inhalt { padding: 0.1rem 1.1rem 1.1rem; }
+.sit-inhalt p { margin-bottom: 0.7rem; }
+.sit-inhalt p:last-child { margin-bottom: 0; }
+.sit-sage { font-family: var(--serif); font-size: 1.22rem; line-height: 1.4; }
+.sit-nicht, .sit-link { font-size: 1.02rem; }
+.sit-nicht { color: var(--ink-soft); }
+
+/* ───────── Warum so? ───────── */
+.warum { margin-top: 3rem; padding-top: 1.3rem; border-top: 1px solid var(--line); }
+.warum .box-label { color: var(--accent); }
+.warum p { margin-bottom: 0.7rem; color: var(--ink-soft); font-size: 1.02rem; }
+.warum-links { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.warum-links .chip { font-size: 1rem; padding: 0.4rem 0.95rem; }
+@media print { .sit-werkzeug, .warum, .sit-chev { display: none !important; } .sit { break-inside: avoid; } }

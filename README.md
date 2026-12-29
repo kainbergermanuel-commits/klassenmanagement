@@ -8,6 +8,8 @@ veröffentlicht über GitHub Pages (`.github/workflows/deploy.yml` baut bei jede
 | `src/data/anker.ts` | Liste der Anker (Reihenfolge, Titel, Kurztext) → Navigation und Startseite |
 | `src/pages/<anker>.astro` | eine Seite pro Anker |
 | `src/data/routinen.ts` | die zehn Routinenkarten |
+| `src/data/situationen.ts` | „Was sage ich, wenn …?“, Situationen mit Sätzen |
+| `src/data/warum.json` | „Warum so?“: welche Ideenkarten zu welcher Seite gehören (auch Quelle der Rücklinks) |
 | `src/components/Box.astro` | Kästen „Kernsatz“ und „Noch offen“ |
 | `src/styles/global.css` | das gesamte Design |
 

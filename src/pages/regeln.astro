@@ -144,7 +144,7 @@ import plakat from '../assets/bilder/klassenregeln.jpg';
   </Box>
 
   <div class="text">
-    <p>
+    <p id="falsch-gepfiffen">
       <strong>Und wenn ich falsch pfeife?</strong> Auch Schiedsrichter irren sich. Dann sage ich es vor allen:
       „Das war mein Fehler. Die Warnung ist gestrichen.“ Ich korrigiere, was ich selbst als falsch erkenne,
       nicht, was am lautesten bestritten wird. So sieht die Klasse: Der Plan gilt auch für mich.
@@ -152,7 +152,7 @@ import plakat from '../assets/bilder/klassenregeln.jpg';
   </div>
 
   <div class="text">
-    <h2>Wenn es kippt</h2>
+    <h2 id="kippt">Wenn es kippt</h2>
     <Note art="verbindung" href="selbstfuehrung/" ziel="Selbstführung">Ruhe in diesem Moment ist keine Technik, sondern innerer Status.</Note>
     <p>
       Respektlosigkeit gegen mich oder eine offene Weigerung sind die Momente, in denen Ruhe am
@@ -172,7 +172,14 @@ import plakat from '../assets/bilder/klassenregeln.jpg';
   </Box>
 
   <div class="text">
-    <h2>Wenn es ernst wird</h2>
+    <p>
+      Sätze für solche und viele andere Momente stehen unter
+      <a href={`${import.meta.env.BASE_URL}situationen/#grenzen`}>„Was sage ich, wenn …?“</a>.
+    </p>
+  </div>
+
+  <div class="text">
+    <h2 id="ernst">Wenn es ernst wird</h2>
     <p>
       Fliegt ein Sessel oder ist jemand in Gefahr, gelten nicht zuerst die Stufen. Dann gilt: erst
       Sicherheit, dann der Plan. Ich gehe ruhig dazwischen, sage wenig und leise. Wenn nötig, holt ein Kind Hilfe

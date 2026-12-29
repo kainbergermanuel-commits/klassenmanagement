@@ -27,5 +27,8 @@ export const ziel = { slug: 'flow', icon: 'waves', titel: 'Flow', kurz: 'Wofür 
 // Das System im Alltag: eine durchgespielte Stunde. Steht im Weiterblättern nach Flow.
 export const stunde = { slug: 'stunde', icon: 'clock-3', titel: 'Eine Stunde im System', kurz: 'Fünfzig Minuten von der Tür bis zum Läuten. Wo welcher Anker greift.' } as const;
 
+// Nachschlagen: Situationen mit Sätzen (nicht im Weiterblättern). Inhalt in situationen.ts.
+export const situation = { slug: 'situationen', icon: 'message-circle', titel: 'Was sage ich, wenn …?', kurz: 'Situationen aus dem Alltag zum Nachschlagen: was ich tue, was ich sage und was ich lasse.' } as const;
+
 // Kompaktfassung zum Ausdrucken (nicht im Weiterblättern).
 export const kompakt = { slug: 'auf-einer-seite', icon: 'scroll-text', titel: 'Auf einer Seite', kurz: 'Alle Anker mit ihrem Kernsatz auf einem A4-Blatt, zum Ausdrucken und Weitergeben.' } as const;

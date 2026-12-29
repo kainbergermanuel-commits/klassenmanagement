@@ -1,7 +1,8 @@
 ---
 import '../styles/global.css';
-import { anker, gruppen, ziel, stunde, kompakt } from '../data/anker';
+import { anker, gruppen, ziel, stunde, situation, kompakt } from '../data/anker';
 import Icon from '../components/Icon.astro';
+import Warum from '../components/Warum.astro';
 
 interface Props {
   title: string;
@@ -77,6 +78,10 @@ const pageTitle = slug ? `${title} · Klassenmanagement-System` : title;
                     <span class="dd-icon"><Icon name={stunde.icon} size={18} /></span>
                     <span class="dd-text"><small>Im Alltag</small><strong>{stunde.titel}</strong></span>
                   </a>
+                  <a class="dd-ziel" href={href(situation.slug)} aria-current={Astro.url.pathname.includes(situation.slug) ? 'page' : undefined}>
+                    <span class="dd-icon"><Icon name={situation.icon} size={18} /></span>
+                    <span class="dd-text"><small>Zum Nachschlagen</small><strong>{situation.titel}</strong></span>
+                  </a>
                   <a class="dd-ziel" href={href(kompakt.slug)} aria-current={Astro.url.pathname.includes(kompakt.slug) ? 'page' : undefined}>
                     <span class="dd-icon"><Icon name={kompakt.icon} size={18} /></span>
                     <span class="dd-text"><small>Zum Ausdrucken</small><strong>{kompakt.titel}</strong></span>
@@ -108,6 +113,7 @@ const pageTitle = slug ? `${title} · Klassenmanagement-System` : title;
         </section>
       )}
       <slot />
+      {slug && <Warum seite={slug} />}
       {slug && (
         <nav class="pager" aria-label="Weiterblättern">
           <a class="prev" href={prev ? href(prev.slug) : base}>

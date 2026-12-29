@@ -1,0 +1,19 @@
+---
+// „Warum so?“ am Seitenende: ein bis drei Ideenkarten aus der Ausrichtung.
+// Einzige Quelle ist src/data/warum.json. Die Rücklinks auf den Karten baut Ideen/_schaufenster/bauen.mjs aus derselben Datei.
+import warum from '../data/warum.json';
+import Icon from './Icon.astro';
+interface Props { seite: string }
+const { seite } = Astro.props;
+const karten = (warum as Record<string, string[][]>)[seite] ?? [];
+const basis = 'https://kainbergermanuel-commits.github.io/ausrichtung/ideen/';
+---
+{karten.length > 0 && (
+  <aside class="warum" aria-label="Warum so? Ideen dahinter">
+    <div class="box-label"><Icon name="lightbulb" size={16} />Warum so?</div>
+    <p>{karten.length > 1 ? 'Die Ideen' : 'Die Idee'} dahinter, ausführlich in meiner Ideen-Sammlung:</p>
+    <div class="warum-links">
+      {karten.map(([slug, titel]) => <a class="chip" href={`${basis}${slug}.html`}>{titel}</a>)}
+    </div>
+  </aside>
+)}

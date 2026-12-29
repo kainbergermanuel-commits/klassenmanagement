@@ -1,0 +1,89 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Warum from '../components/Warum.astro';
+import { situationen } from '../data/situationen';
+import { situation } from '../data/anker';
+const base = import.meta.env.BASE_URL;
+const anzahl = situationen.reduce((n, g) => n + g.liste.length, 0);
+---
+<Base title={`${situation.titel} · Klassenmanagement-System`} description={situation.kurz}>
+  <section class="hero">
+    <span class="icon-badge icon-badge-lg"><Icon name={situation.icon} size={28} /></span>
+    <div class="eyebrow">Zum Nachschlagen</div>
+    <h1>{situation.titel}</h1>
+    <p class="lead">
+      {anzahl} Situationen aus dem Alltag: was ich tue, was ich sage und was ich lasse.
+      Vorschläge in meiner Sprache, nicht zum Auswendiglernen.
+    </p>
+  </section>
+
+  <div class="text">
+    <h2>Drei Dinge gelten immer</h2>
+    <ul>
+      <li><strong>Drei Sekunden.</strong> Zwischen dem, was passiert, und dem, was ich sage, liegt eine Pause.</li>
+      <li><strong>Leiser und langsamer.</strong> Je lauter die Klasse, desto leiser ich. Je hektischer es wird, desto langsamer spreche ich.</li>
+      <li><strong>Regelbruch oder nicht?</strong> Bei einem Regelbruch gelten die <a href={`${base}regeln/`}>drei Stufen</a>: Regel nennen, Stufe nennen, weitermachen. Bei allem anderen hilft ein kurzer Satz oder eine Frage. Wo die Stufen gelten, steht die Regel dabei.</li>
+    </ul>
+  </div>
+
+  <div class="sit-werkzeug" id="sit-werkzeug" hidden>
+    <label class="sit-suche"><Icon name="search" size={18} /><span class="sr-only">Situation suchen</span>
+      <input type="search" placeholder="Suchen, zum Beispiel: hineinrufen" autocomplete="off" />
+    </label>
+    <p class="sit-stand" role="status" aria-live="polite"></p>
+  </div>
+
+  {situationen.map((g) => (
+    <section class="sit-gruppe" id={g.id} aria-labelledby={`g-${g.id}`}>
+      <h2 id={`g-${g.id}`}>{g.titel}</h2>
+      <p class="sit-kurz">{g.kurz}</p>
+      {g.liste.map((s) => (
+        <details class="sit" id={s.id} data-such={[s.t, s.such, s.tue, ...(s.sage ?? []), s.nicht, s.regel, g.titel].filter(Boolean).join(' ').toLowerCase()}>
+          <summary><span class="sit-titel">{s.t}</span>{s.regel && <span class="sit-regel">{s.regel}</span>}<Icon name="chevron-down" size={18} class="sit-chev" /></summary>
+          <div class="sit-inhalt">
+            <p>{s.tue}</p>
+            {s.sage?.map((x) => <p class="sit-sage">„{x}“</p>)}
+            {s.nicht && <p class="sit-nicht"><strong>Lieber nicht:</strong> {s.nicht}</p>}
+            {s.link && <p class="sit-link"><a href={`${base}${s.link[0]}`}>Mehr dazu: {s.link[1]}</a></p>}
+          </div>
+        </details>
+      ))}
+    </section>
+  ))}
+
+  <Warum seite="situationen" />
+  <p class="quelle">
+    Die Sätze sind meine eigenen. Das Aussprechen von Konsequenzen, das Nicht-Antworten auf Hineingerufenes und die Hilfe nach dem Versuch
+    sind angelehnt an Michael Linsin, <em>Smart Classroom Management</em>, die goldene Brücke an Matthias Schranner.
+  </p>
+
+  <script>
+    const werkzeug = document.getElementById('sit-werkzeug')!;
+    const feld = werkzeug.querySelector('input')!;
+    const stand = werkzeug.querySelector('.sit-stand')!;
+    const alle = [...document.querySelectorAll<HTMLDetailsElement>('.sit')];
+    const gruppen = [...document.querySelectorAll<HTMLElement>('.sit-gruppe')];
+    werkzeug.hidden = false; // Suche nur zeigen, wenn sie funktioniert
+    const suche = () => {
+      const worte = feld.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      let n = 0;
+      alle.forEach((d) => { const ok = worte.every((w) => d.dataset.such!.includes(w)); d.hidden = !ok; if (ok) n++; });
+      gruppen.forEach((g) => { g.hidden = !g.querySelector('.sit:not([hidden])'); });
+      stand.textContent = !worte.length ? '' : n === 0 ? 'Nichts gefunden. Versuche ein kürzeres Wort.' : n === 1 ? '1 Situation' : `${n} Situationen`;
+      if (worte.length && n === 1) alle.find((d) => !d.hidden)!.open = true;
+    };
+    feld.addEventListener('input', suche);
+    // Direktlink auf eine Situation öffnet sie
+    const oeffne = () => {
+      const d = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+      if (d instanceof HTMLDetailsElement) { d.open = true; d.scrollIntoView(); }
+    };
+    addEventListener('hashchange', oeffne);
+    oeffne();
+    // Beim Drucken alles aufklappen, danach den vorigen Zustand herstellen
+    let offen: boolean[] = [];
+    addEventListener('beforeprint', () => { offen = alle.map((d) => d.open); alle.forEach((d) => (d.open = true)); });
+    addEventListener('afterprint', () => alle.forEach((d, i) => (d.open = offen[i])));
+  </script>
+</Base>
