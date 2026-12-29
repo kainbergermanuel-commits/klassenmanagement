@@ -90,6 +90,7 @@ const pageTitle = slug ? `${title} · Klassenmanagement-System` : title;
               </div>
             </div>
             <a class="nav-link" href={href('material')} aria-current={Astro.url.pathname.includes('/material') ? 'page' : undefined}>Material</a>
+            <a class="nav-link" href={href('neues')} aria-current={Astro.url.pathname.includes('/neues') ? 'page' : undefined}>Neues</a>
             <a class="nav-link nav-only-mobile" href={href('quellen')}>Quellen</a>
           </nav>
           <button class="icon-btn theme-toggle" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">

@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import { neues } from '../data/neues';
+const base = import.meta.env.BASE_URL;
+const datum = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('de-AT', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const ART = { neu: 'Neu', geaendert: 'Geändert' };
+---
+<Base title="Neues · Klassenmanagement-System" description="Was am Klassenmanagement-System neu ist oder sich geändert hat.">
+  <section class="hero">
+    <div class="eyebrow">Änderungsprotokoll</div>
+    <h1>Neues</h1>
+    <p class="lead">Das System wächst mit. Hier steht, was dazugekommen ist und was jetzt anders gilt, das Neueste zuerst.</p>
+  </section>
+  <div class="text">
+    {neues.map((t) => (
+      <section class="n-tag">
+        <h2><time datetime={t.datum}>{datum(t.datum)}</time></h2>
+        <ul class="n-liste">
+          {t.eintraege.map((e) => (
+            <li>
+              <span class:list={['n-art', e.art]}>{ART[e.art]}</span>
+              <div>
+                {e.ziel === undefined ? <strong>{e.titel}</strong> : <a href={`${base}${e.ziel}`}>{e.titel}</a>}
+                <p>{e.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>
+
+<style>
+  .n-tag { margin-bottom: 2.6rem; }
+  .n-liste { list-style: none; padding: 0; margin: 1rem 0 0; }
+  .n-liste li { display: grid; grid-template-columns: 6rem 1fr; gap: 0.3rem 1rem; padding: 0.9rem 0; margin: 0; border-top: 1px solid var(--line); }
+  .n-liste li::before { content: none; }
+  .n-liste a, .n-liste strong { font-weight: 600; }
+  .n-liste p { margin: 0.2rem 0 0; }
+  .n-art { font-size: 0.95rem; font-weight: 600; color: var(--ink-soft); }
+  .n-art.neu { color: var(--accent); }
+  @media (max-width: 520px) { .n-liste li { grid-template-columns: 1fr; } }
+</style>
