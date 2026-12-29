@@ -10,7 +10,7 @@ veröffentlicht über GitHub Pages (`.github/workflows/deploy.yml` baut bei jede
 | `src/data/routinen.ts` | die zehn Routinenkarten |
 | `src/data/situationen.ts` | „Was sage ich, wenn …?“, Situationen mit Sätzen |
 | `src/data/warum.json` | „Warum so?“: welche Ideenkarten zu welcher Seite gehören (auch Quelle der Rücklinks) |
-| `vorlagen/vertretungsblatt.html` | Quelle des Vertretungszettels, PDF und Vorschau mit `python3 vorlagen/vertretungsblatt.py` |
+| `vorlagen/heute-ohne-mich.html` | Quelle des Plakats „Heute ohne mich“, PDF und Vorschau mit `python3 vorlagen/heute-ohne-mich.py` |
 | `src/components/Box.astro` | Kästen „Kernsatz“ und „Noch offen“ |
 | `src/styles/global.css` | das gesamte Design |
 
