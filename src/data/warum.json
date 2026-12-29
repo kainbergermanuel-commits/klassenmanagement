@@ -1,6 +1,6 @@
 {
   "haltung": [["freiheit-in-grenzen", "Freiheit in Grenzen"], ["nett-ist-nicht-freundlich", "Nett ist nicht freundlich"], ["neutralitaet", "Neutrale Sicht"]],
-  "selbstfuehrung": [["fmu", "F/M/U-Rollen"], ["innerer-status", "Innerer Status"], ["nicht-persoenlich-nehmen", "Nicht persönlich nehmen"]],
+  "selbstfuehrung": [["fmu", "F/M/U-Rollen"], ["innerer-status", "Innerer Status"], ["nicht-persoenlich-nehmen", "Nicht persönlich nehmen"], ["mitgefuehl-ohne-sog", "Mitgefühl ohne Sog"]],
   "beziehung": [["moegen-ist-eine-entscheidung", "Mögen ist eine Entscheidung"], ["lieben-ist-nicht-nachgeben", "Lieben, nicht nachgeben"], ["der-gute-koch", "Der gute Koch"]],
   "regeln": [["vorab-entscheiden", "Vorab entscheiden"], ["goldene-bruecke", "Die goldene Brücke"], ["eltern-informieren", "Eltern informieren"]],
   "training": [["training-statt-lernen", "Training statt Lernen"], ["zwei-arten-zu-lernen", "Zwei Arten zu lernen"], ["rueckfall", "Jans Rückfall"]],
@@ -8,5 +8,5 @@
   "gewohnheiten": [["gewohnheiten-als-hebel", "Gewohnheiten als Hebel"], ["jean-paul", "Jean-Paul"], ["mastergewohnheit", "Mastergewohnheit"]],
   "standards": [["verantwortung-zurueckgeben", "Verantwortung zurückgeben"], ["stille-kompetenz", "Stille Kompetenz"]],
   "flow": [["flow", "Flow"], ["flow-kanal", "Flow-Kanal"], ["was-in-der-ruhe-waechst", "Was in der Ruhe wächst"]],
-  "situationen": [["refraktaerphase", "Gefühle brauchen Zeit"], ["loesen-statt-ueberzeugen", "Lösen statt überzeugen"]]
+  "situationen": [["refraktaerphase", "Gefühle brauchen Zeit"], ["loesen-statt-ueberzeugen", "Lösen statt überzeugen"], ["gespraech-ankuendigen", "Dem Gespräch einen Rahmen geben"], ["nie-und-immer", "Nie und immer"]]
 }

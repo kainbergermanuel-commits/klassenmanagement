@@ -5,6 +5,10 @@ export interface Tag { datum: string; eintraege: Eintrag[] }
 
 export const neues: Tag[] = [
   { datum: '2026-12-29', eintraege: [
+    { art: 'neu', titel: 'Mitfühlen, ohne es mitzunehmen', text: 'Drei Schritte, wenn mir der Kummer eines Kindes nahegeht.', ziel: 'selbstfuehrung/#mitfuehlen' },
+    { art: 'neu', titel: 'Drei Sätze für das schwierige Elterngespräch', text: 'Worum es geht, was am Ende stehen soll, und ob das so passt.', ziel: 'situationen/#eltern-gespraech' },
+    { art: 'neu', titel: 'Statt „nie“ und „immer“', text: 'Sagen, was ich gesehen habe und was es bewirkt.', ziel: 'situationen/#nie-immer' },
+    { art: 'neu', titel: 'Wenn ein Kind mir etwas anvertraut', text: 'Zuerst zählt, dass es gekommen ist. Erst dann kommt die Sache.', ziel: 'situationen/#kind-vertraut' },
     { art: 'neu', titel: 'Wenn ich nicht da bin', text: 'Die Klasse trägt die Vertretungsstunde. Ein Plakat mit vier Schritten erinnert sie an den Ablauf.', ziel: 'routinen/#vertretung' },
     { art: 'neu', titel: 'Die Kinder erklären es mir', text: 'Wo sie beim Erklären stocken, ist der Ablauf noch unklar.', ziel: 'training/#kinder-erklaeren' },
     { art: 'neu', titel: 'Regel 3 sichtbar machen', text: 'Was sehe und höre ich, wenn jemand respektvoll ist?', ziel: 'regeln/#regel-3' },
