@@ -18,5 +18,5 @@ with tempfile.TemporaryDirectory() as t:
     q.write_text(html)
     subprocess.run([chrome, '--headless', '--disable-gpu', '--virtual-time-budget=4000', '--no-pdf-header-footer',
                     f'--print-to-pdf={pdf}', q.as_uri()], check=True, capture_output=True, timeout=60)
-subprocess.run(['pdftoppm', '-r', '110', '-jpeg', '-singlefile', str(pdf), str(wurzel / 'src/assets/bilder/vertretungsblatt')], check=True)
+subprocess.run(['pdftoppm', '-r', '130', '-jpeg', '-singlefile', '-W', '1074', '-H', '758', str(pdf), str(wurzel / 'src/assets/bilder/vertretungsblatt')], check=True)
 print(pdf)

@@ -5,7 +5,7 @@ export interface Tag { datum: string; eintraege: Eintrag[] }
 
 export const neues: Tag[] = [
   { datum: '2026-12-29', eintraege: [
-    { art: 'neu', titel: 'Vertretungsblatt', text: 'Eine A4-Seite zum Ausfüllen, damit die Klasse auch ohne mich ihren Takt behält.', ziel: 'material/#vertretungsblatt' },
+    { art: 'neu', titel: 'Wenn ich nicht da bin', text: 'Die Klasse trägt die Vertretungsstunde. Für die Vertretung genügt ein Zettel mit drei Zeilen.', ziel: 'routinen/#vertretung' },
     { art: 'neu', titel: 'Die Kinder erklären es mir', text: 'Wo sie beim Erklären stocken, ist der Ablauf noch unklar.', ziel: 'training/#kinder-erklaeren' },
     { art: 'neu', titel: 'Regel 3 sichtbar machen', text: 'Was sehe und höre ich, wenn jemand respektvoll ist?', ziel: 'regeln/#regel-3' },
     { art: 'neu', titel: 'Situationen mit Eltern', text: 'Eine verärgerte Nachricht und der Wunsch nach einer Ausnahme: freundlich zuhören, beim Plan bleiben.', ziel: 'situationen/#eltern' },
