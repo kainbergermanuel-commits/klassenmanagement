@@ -4,14 +4,15 @@
 /* ───────── Farben: hell (Standard) ───────── */
 :root {
   --bg: #f8f6f1;
+  --on-accent: #fff; /* Schrift auf gefüllten Akzentflächen */
   --bg-deep: #efebe2;
   --surface: rgba(255, 255, 255, 0.62);
   --surface-solid: #ffffff;
   --ink: #1a2426;
   --ink-soft: #56645f;
   --line: rgba(26, 36, 38, 0.1);
-  --accent: #0e7f78;
-  --accent-2: #3f8fb0;
+  --accent: #0b6f69;
+  --accent-2: #2a6d8a;
   --warm: #c9935a;
   --glow-1: rgba(14, 127, 120, 0.16);
   --glow-2: rgba(201, 147, 90, 0.14);
@@ -20,7 +21,7 @@
   --merke-b: rgba(63, 143, 176, 0.08);
   --offen-a: rgba(201, 147, 90, 0.16);
   --offen-b: rgba(201, 147, 90, 0.04);
-  --offen: #a5682c;
+  --offen: #8a5420;
   --shadow: 0 1px 2px rgba(26, 36, 38, 0.04), 0 8px 28px -12px rgba(26, 36, 38, 0.14);
   --serif: 'Fraunces Variable', Georgia, serif;
   --sans: 'Source Sans 3 Variable', system-ui, sans-serif;
@@ -42,6 +43,7 @@
   --line: rgba(233, 229, 220, 0.1);
   --accent: #5cc9bf;
   --accent-2: #7cb8d6;
+  --on-accent: #0f1516;
   --warm: #e0b07a;
   --glow-1: rgba(92, 201, 191, 0.13);
   --glow-2: rgba(224, 176, 122, 0.08);
@@ -227,7 +229,7 @@ a.card:hover::after { opacity: 1; }
 .steps li { counter-increment: s; position: relative; padding-left: 3.1rem; margin: 0 0 1.2rem; }
 .steps li::before {
   content: counter(s); position: absolute; left: 0; top: 0.05rem; width: 2.1rem; height: 2.1rem; border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: #fff;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2)); color: var(--on-accent);
   font-weight: 650; display: grid; place-items: center; font-size: 0.92rem;
   box-shadow: 0 0 0 4px var(--merke-a);
 }
@@ -444,7 +446,7 @@ a.card:hover::after { opacity: 1; }
 .material-actions { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
 .dl-btn {
   display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.55rem 1rem; border-radius: 999px;
-  color: #fff; text-decoration: none; font-weight: 600; font-size: 0.93rem;
+  color: var(--on-accent); text-decoration: none; font-weight: 600; font-size: 0.93rem;
   background: linear-gradient(135deg, var(--accent), var(--accent-2)); transition: transform 0.2s, box-shadow 0.2s;
 }
 .dl-btn:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
@@ -706,7 +708,7 @@ main.wrap > .blatt {
   @page blatt { size: A4; margin: 0; }
   :root, :root[data-theme='dark'] {
     --bg: #fff; --surface: #fff; --surface-solid: #fff; --ink: #1a2426; --ink-soft: #4f5d58; --line: rgba(26,36,38,0.14);
-    --accent: #0e7f78; --accent-2: #3f8fb0; --warm: #c9935a;
+    --accent: #0b6f69; --accent-2: #2a6d8a; --warm: #c9935a;
     --merke-a: rgba(14,127,120,0.1); --merke-b: rgba(63,143,176,0.08); --offen-a: rgba(201,147,90,0.16);
   }
   html, body { background: #fff !important; }

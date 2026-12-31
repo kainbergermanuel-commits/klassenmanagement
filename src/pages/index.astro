@@ -39,6 +39,7 @@ const base = import.meta.env.BASE_URL;
     Klare Führung am Anfang ist kein Widerspruch zur Selbstständigkeit, sondern der Weg dorthin. Am Ende steht ein Klassenzimmer, das sich selbst trägt.
   </p>
 
+  <h2 class="sr-only">Die neun Anker</h2>
   <div class="grid wide">
     {anker.map((a, i) => (
       <a class="card" href={`${base}${a.slug}/`}>
@@ -78,6 +79,12 @@ const base = import.meta.env.BASE_URL;
     <p>
       <strong>Eines ist nicht verhandelbar:</strong> Vereinbarte Konsequenzen kommen verlässlich und gelten für alle
       Kinder. Nur so sind sie fair. Und jede Anpassung misst sich an einer Frage: Schützt sie das Lernen der Kinder?
+    </p>
+    <h2>Woher die Ideen kommen</h2>
+    <p>
+      Hier steht, was ich in der Klasse tue. Die Ideen dahinter sammle ich an einem eigenen Ort, in meiner
+      <a href="https://kainbergermanuel-commits.github.io/ausrichtung/">Ausrichtung</a>. Auf wem das System
+      aufbaut, steht bei den <a href={`${base}quellen/`}>Quellen</a>.
     </p>
   </div>
 

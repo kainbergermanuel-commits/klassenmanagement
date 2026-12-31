@@ -4,6 +4,13 @@ export interface Eintrag { art: 'neu' | 'geaendert'; titel: string; text: string
 export interface Tag { datum: string; eintraege: Eintrag[] }
 
 export const neues: Tag[] = [
+  { datum: '2026-12-31', eintraege: [
+    { art: 'neu', titel: 'Eine Frage vor dem Ärger', text: 'Wie war ich mit zwölf? Die Antwort ändert nicht die Regel, aber meinen Ton.', ziel: 'haltung/#mit-zwoelf' },
+    { art: 'neu', titel: 'Meine Prüfliste bei Unruhe', text: 'Acht Fragen an mich, bevor ich die Ursache bei der Klasse suche.', ziel: 'selbstfuehrung/#pruefliste' },
+    { art: 'geaendert', titel: 'Den Anfang sichern', text: 'Vor der Stillarbeit zeigt jedes Kind kurz, dass es den ersten Schritt kennt.', ziel: 'standards/#hilfe' },
+    { art: 'neu', titel: 'Drei Vorschläge, noch nicht entschieden', text: 'Zwei Minuten Vorschau und Gruppenarbeit bei den Routinen, Höflichkeit in drei Paaren bei den Gewohnheiten.', ziel: 'routinen/#vorschau' },
+    { art: 'neu', titel: 'Woher die Ideen kommen', text: 'Startseite und Quellen führen jetzt zur Ausrichtung, der Sammlung hinter dem System.', ziel: 'quellen/' },
+  ] },
   { datum: '2026-12-29', eintraege: [
     { art: 'neu', titel: 'Mitfühlen, ohne es mitzunehmen', text: 'Drei Schritte, wenn mir der Kummer eines Kindes nahegeht.', ziel: 'selbstfuehrung/#mitfuehlen' },
     { art: 'neu', titel: 'Drei Sätze für das schwierige Elterngespräch', text: 'Worum es geht, was am Ende stehen soll, und ob das so passt.', ziel: 'situationen/#eltern-gespraech' },

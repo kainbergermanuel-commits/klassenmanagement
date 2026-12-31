@@ -7,4 +7,6 @@ export default defineConfig({
   site: 'https://kainbergermanuel-commits.github.io',
   base: '/klassenmanagement',
   trailingSlash: 'always',
+  // Der Standard ('jsx') löscht das Leerzeichen, wenn ein Link oder fettes Wort in einer neuen Zeile beginnt.
+  compressHTML: true,
 });
